@@ -84,6 +84,8 @@
     },
     "@typescript-eslint/typescript-estree": {
       "minimatch": "11.0.1"
-    }
+    },
+    "vite": "8.3.7",
+    "parse5": "8.1.1"
   }
 }
